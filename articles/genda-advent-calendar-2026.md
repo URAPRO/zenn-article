@@ -4,6 +4,7 @@ emoji: "🎬"
 type: "idea"
 topics: ["adventcalendar", "生成ai", "claude", "suno", "技術広報"]
 published: true
+publication_name: "genda_jp"
 ---
 
 こんにちは、あでぃです。
