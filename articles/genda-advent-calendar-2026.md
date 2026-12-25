@@ -6,7 +6,8 @@ topics: ["adventcalendar", "生成ai", "claude", "suno", "技術広報"]
 published: true
 ---
 
-こんにちは、あでぃです。GENDAで技術広報に関わっています。
+こんにちは、あでぃです。
+GENDAでEngineering Officeのマネージャーをしていて、技術広報に関わっています。
 
 この記事は[GENDA Advent Calendar 2026](https://qiita.com/advent-calendar/2026/genda) シリーズ3の25日目の記事です。アドベントカレンダーもついに最終日を迎えました。
 
